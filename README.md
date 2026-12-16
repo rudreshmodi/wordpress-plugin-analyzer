@@ -104,4 +104,3 @@ The check runs in your browser. Your plugin is not uploaded, and the history sta
 - [WordPress plugin security handbook](https://developer.wordpress.org/plugins/security/)
 - [WordPress.org plugin guidelines](https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/)
 - [How readme.txt works](https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/)
-- [Plugin Check, the official WordPress.org tool](https://wordpress.org/plugins/plugin-check/)
