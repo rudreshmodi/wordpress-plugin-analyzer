@@ -29,7 +29,7 @@
 
 ## <img src="https://api.iconify.design/mdi/rocket-launch.svg?color=%232250c8" width="28" height="28" align="center" alt=""> How to use it
 
-1. Open the **[live tool](https://payalsutariya.github.io/wordpress-plugin-analyzer/)**. There is nothing to install and no account to create.
+1. Open the **[live tool](https://rudreshmodi.github.io/wordpress-plugin-analyzer/)**. There is nothing to install and no account to create.
 2. Drop in a plugin **ZIP**, a plugin **folder** or a **readme.txt** file.
 3. Read the result. Start with the issues at the top, because the most serious ones come first.
 4. Download the report as a **PDF** or **HTML** file if you want to share it.
