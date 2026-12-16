@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rudreshmodi.github.io/wordpress-plugin-analyzer/"><img src="https://img.shields.io/badge/Open_the_live_tool-2250C8?style=for-the-badge&logo=rocket&logoColor=white" alt="Open the live tool"></a>
+  <a href="https://rudreshmodi.github.io/wordpress-plugin-analyzer/" target="_blank"><img src="https://img.shields.io/badge/Open_the_live_tool-2250C8?style=for-the-badge&logo=rocket&logoColor=white" alt="Open the live tool"></a>
 </p>
 
 <p align="center">
